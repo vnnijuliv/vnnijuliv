@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hei 👋
 
 <!--
 **vnnijuliv/vnnijuliv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+#### ✨LAB tieto- ja viestintätekniikan insinööriopiskelija✨
+
+⚡ammatiltani eläintenhoitaja, klinikkaeläinhoitaja
+
+😄 harrastuksia kuntosali, käsityöt, koiran kanssa puuhailu
+
+🌱 muita kivoja juttuja: kasvit, metsäily, sarjat, kirppistely
